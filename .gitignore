@@ -1,0 +1,22 @@
+# Dataset (Large files, do not upload)
+data_roadlanedetection/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Temporary images
+temp_upload.png
+
+# Ignore all documentation and logs except README.md
+*.md
+!README.md
+*.txt
